@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 - 2026-12-15
+
+- Update development PyYAML to 6.0.5.
+
 ## 1.0.7 - 2026-11-24
 
 - Update development PyYAML to 6.0.4.
